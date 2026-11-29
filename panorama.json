@@ -1,6 +1,10 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "De España a Uruguay, la herramienta interactiva que permite ver la crisis global de vivienda país por país (y las posibles soluciones)"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando"
   },
   {
@@ -9,14 +13,10 @@
   },
   {
     "region": "BBC Mundo",
-    "texto": "De España a Uruguay, la herramienta interactiva que permite ver la crisis global de vivienda país por país (y las posibles soluciones)"
+    "texto": "\"Estoy aquí para hablar de Palestina, si la noticia soy yo no habré tenido éxito\": Francesca Albanese llega a México tras serle negado el ingreso a Costa Rica"
   },
   {
     "region": "BBC Mundo",
     "texto": "Erika Cheung, la joven que creció en la pobreza y terminó exponiendo el fraude multimillonario de Elizabeth Holmes con Theranos"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "¿Por qué la temperatura corporal de los humanos se ha reducido en los últimos 150 años?"
   }
 ]
