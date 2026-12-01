@@ -1,7 +1,11 @@
 [
   {
     "region": "BBC Mundo",
-    "texto": "Quiénes son los grandes ganadores y perdedores de las elecciones en España"
+    "texto": "Qué es la remigración, la polémica propuesta de Vox en España que gana terreno en Europa y que plantea la expulsión de millones de personas"
+  },
+  {
+    "region": "BBC Mundo",
+    "texto": "Quiénes son los grandes ganadores y los perdedores de las elecciones en España"
   },
   {
     "region": "BBC Mundo",
@@ -9,14 +13,10 @@
   },
   {
     "region": "BBC Mundo",
-    "texto": "Análisis de la BBC: el Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?"
-  },
-  {
-    "region": "BBC Mundo",
     "texto": "Los 14 atletas franceses detenidos en Chile por la presunta profanación de un sitio arqueológico"
   },
   {
     "region": "BBC Mundo",
-    "texto": "La creciente moda en Europa de los autos pequeños que no circulan a más de 45km/h"
+    "texto": "La maravilla de la naturaleza creada por el impacto de un meteorito gigante en Canadá"
   }
 ]
