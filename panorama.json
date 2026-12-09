@@ -1,15 +1,15 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "\"Sería una total pérdida de relevancia para la región\": por qué está en riesgo la oportunidad de que alguien de América Latina lidere la ONU"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945"
   },
   {
     "region": "BBC Mundo",
-    "texto": "Luis Carlos Rúa, el senador colombiano que se disfraza de elefante blanco y al que la revista Time considera una \"estrella emergente\""
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "El ejecutivo acusado en EE.UU. de desviar chips de Nvidia a China valorados en miles de millones de dólares"
+    "texto": "\"La autoridad del líder es casi divina, por eso no pueden permitir dioses\": las denuncias de persecución contra los cristianos en Corea del Norte"
   },
   {
     "region": "BBC Mundo",
@@ -17,6 +17,6 @@
   },
   {
     "region": "BBC Mundo",
-    "texto": "¿Cómo pudo el hombre acusado de violarme alegar que consentí mantener relaciones sexuales si yo tenía 14 años?"
+    "texto": "Por qué los españoles se besan tanto en público"
   }
 ]
