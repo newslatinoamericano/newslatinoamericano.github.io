@@ -1,7 +1,15 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "Nicosia, la última capital del mundo que sigue dividida y separada por alambres de púas y torres de vigilancia"
+  },
+  {
+    "region": "BBC Mundo",
+    "texto": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos"
   },
   {
     "region": "BBC Mundo",
@@ -9,14 +17,6 @@
   },
   {
     "region": "BBC Mundo",
-    "texto": "\"Es una catástrofe\": al menos 13 muertos y más de 1.800 heridos tras una serie de explosiones en una fábrica de municiones en Serbia"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo pueden estar moldeando nuestra salud"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "Qué era la xenía, la obligación griega de tratar bien a los extraños que se contrapone a la xenofobia"
+    "texto": "De \"El gran debut\" a \"La bola negra\": las 26 mejores películas de 2026, según los críticos de la BBC"
   }
 ]
