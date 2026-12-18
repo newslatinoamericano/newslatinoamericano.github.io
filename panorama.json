@@ -1,6 +1,10 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "\"Estaba haciendo todo como se debe\": los partidarios de Trump que piden la liberación de un inmigrante nacido en El Salvador detenido por ICE"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos"
   },
   {
@@ -9,14 +13,10 @@
   },
   {
     "region": "BBC Mundo",
-    "texto": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein"
+    "texto": "Sicilia aprueba pagar a los jóvenes cientos de euros al mes para evitar que emigren de la isla"
   },
   {
     "region": "BBC Mundo",
-    "texto": "Qué es el Tercer Comando Puro, la banda \"narcopentecostal\" que usa la bandera de Israel como insignia y gana fuerza en Brasil"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "Las influencers adolescentes a las que les pagan para divulgar desinformación sobre anticonceptivos"
+    "texto": "La trágica muerte de una moderadora de redes sociales en España y la lucha de su familia por justicia"
   }
 ]
