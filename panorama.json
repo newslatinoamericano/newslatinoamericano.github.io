@@ -1,15 +1,11 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "Cómo fueron aniquilados los selk'nam de Tierra del Fuego (y la lucha de sus descendientes para que Chile reconociera que todavía existen)"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "Sentencian a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024"
   },
   {
     "region": "BBC Mundo",
@@ -17,6 +13,10 @@
   },
   {
     "region": "BBC Mundo",
-    "texto": "\"Es casi como una obsesión\": julmust, el refresco navideño sueco que rivaliza con Coca-Cola"
+    "texto": "\"A los 12 años atrapé con mis manos una boa y ahora gente de todo Puerto Rico me pide ayuda para cazar serpientes\""
+  },
+  {
+    "region": "BBC Mundo",
+    "texto": "Una \"Cenicienta de la vida real\": la chica pobre de Gales que se convirtió en una princesa nórdica"
   }
 ]
