@@ -5,6 +5,10 @@
   },
   {
     "region": "BBC Mundo",
+    "texto": "Rumania acusa a Rusia de atacar tres buques de carga en aguas territoriales de ese país miembro de la OTAN"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)"
   },
   {
@@ -14,9 +18,5 @@
   {
     "region": "BBC Mundo",
     "texto": "\"A los 12 años atrapé con mis manos una boa y ahora gente de todo Puerto Rico me pide ayuda para cazar serpientes\""
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "Una \"Cenicienta de la vida real\": la chica pobre de Gales que se convirtió en una princesa nórdica"
   }
 ]
