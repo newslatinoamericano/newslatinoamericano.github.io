@@ -1,6 +1,10 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política)"
   },
   {
@@ -9,14 +13,10 @@
   },
   {
     "region": "BBC Mundo",
-    "texto": "Condenan a cadena perpetua al hombre que drogó a su esposa para que él y otros hombres abusaran sexualmente de ella en Reino Unido"
+    "texto": "Cómo es la Navidad en Japón, donde la Nochebuena se parece a San Valentín"
   },
   {
     "region": "BBC Mundo",
     "texto": "El excepcional mosaico milenario hallado en la escuela en la que Aristóteles enseñó a Alejandro Magno"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "14 de las mejores imágenes de 2026"
   }
 ]
