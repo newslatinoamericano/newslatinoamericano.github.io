@@ -1,11 +1,15 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU."
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile"
   },
   {
     "region": "BBC Mundo",
-    "texto": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla"
+    "texto": "La nueva represa para salvar el Canal de Panamá que desplazará a cientos de familias"
   },
   {
     "region": "BBC Mundo",
@@ -14,9 +18,5 @@
   {
     "region": "BBC Mundo",
     "texto": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva)"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "Una Navidad sin apetito: cómo las inyecciones para adelgazar están cambiando los banquetes de las fiestas"
   }
 ]
