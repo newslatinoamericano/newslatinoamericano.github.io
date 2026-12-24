@@ -1,6 +1,10 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "La nueva represa para salvar el Canal de Panamá que desplazará a cientos de familias"
   },
   {
@@ -14,9 +18,5 @@
   {
     "region": "BBC Mundo",
     "texto": "\"Million Dollar Baby\" y otras 5 películas emblemáticas de Clint Eastwood"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva)"
   }
 ]
