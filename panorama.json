@@ -1,6 +1,10 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "Escucha BBC Mundo | La familia que invitó a un extraño a su casa para Navidad y lo acogió por 45 años"
   },
   {
@@ -14,9 +18,5 @@
   {
     "region": "BBC Mundo",
     "texto": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "La primera renovación en 600 años de la Gruta de la Natividad, el lugar donde se cree que nació Jesús"
   }
 ]
