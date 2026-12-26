@@ -1,6 +1,14 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad"
+  },
+  {
+    "region": "BBC Mundo",
+    "texto": "China advierte de un caos económico mundial por la ley estadounidense sobre chips"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe"
   },
   {
@@ -9,14 +17,6 @@
   },
   {
     "region": "BBC Mundo",
-    "texto": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos"
-  },
-  {
-    "region": "BBC Mundo",
     "texto": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras"
   }
 ]
