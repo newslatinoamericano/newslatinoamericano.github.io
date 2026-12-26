@@ -1,6 +1,10 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad"
   },
   {
@@ -14,9 +18,5 @@
   {
     "region": "BBC Mundo",
     "texto": "La historia sobre un acto de bondad que se hizo viral la Navidad pasada (y cómo siguieron sus vidas)"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química"
   }
 ]
