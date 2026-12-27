@@ -1,6 +1,10 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)"
   },
   {
@@ -13,10 +17,6 @@
   },
   {
     "region": "BBC Mundo",
-    "texto": "China advierte de un caos económico mundial por la ley estadounidense sobre chips"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "\"El hijo del oligarca\": la misteriosa muerte de un joven de 19 años que relata uno de los mejores libros de 2026"
+    "texto": "Peggy Guggenheim, la heredera que escandalizó a la alta sociedad y transformó el arte moderno"
   }
 ]
