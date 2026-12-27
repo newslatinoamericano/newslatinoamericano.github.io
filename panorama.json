@@ -1,6 +1,10 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "Por qué las superpotencias del mundo son más frágiles de lo que parecen"
   },
   {
@@ -9,14 +13,10 @@
   },
   {
     "region": "BBC Mundo",
-    "texto": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño"
+    "texto": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas"
   },
   {
     "region": "BBC Mundo",
-    "texto": "\"Mi padre me robó mi buen nombre y me dejó sólo la fama vacía de ser su hijo\": la verdadera historia de Christopher Robin, el niño que inspiró los libros de Winnie the Pooh"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca"
+    "texto": "\"Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión\""
   }
 ]
