@@ -1,6 +1,10 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina"
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela"
   },
   {
@@ -9,14 +13,10 @@
   },
   {
     "region": "BBC Mundo",
-    "texto": "3 posibles respuestas de Cuba al ataque de EE.UU."
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba"
-  },
-  {
-    "region": "BBC Mundo",
     "texto": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana"
+  },
+  {
+    "region": "BBC Mundo",
+    "texto": "6 teorías sobre \"Puedes verlo todo\", el documental sobre Elizabeth Holmes que se convirtió en el fenómeno cinematográfico de 2026"
   }
 ]
