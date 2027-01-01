@@ -1,7 +1,15 @@
 [
   {
     "region": "BBC Mundo",
-    "texto": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\""
+    "texto": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo"
+  },
+  {
+    "region": "BBC Mundo",
+    "texto": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba"
+  },
+  {
+    "region": "BBC Mundo",
+    "texto": "Cómo la arquitectura moldea a Oslo como capital mundial de la paz"
   },
   {
     "region": "BBC Mundo",
@@ -9,14 +17,6 @@
   },
   {
     "region": "BBC Mundo",
-    "texto": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026"
+    "texto": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\""
   }
 ]
