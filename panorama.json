@@ -1,6 +1,10 @@
 [
   {
     "region": "BBC Mundo",
+    "texto": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\""
+  },
+  {
+    "region": "BBC Mundo",
     "texto": "Qué aprendí sobre \"la emoción más incomprendida\" al analizar 26.000 cosas de las que se arrepienten las personas"
   },
   {
@@ -14,9 +18,5 @@
   {
     "region": "BBC Mundo",
     "texto": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026"
-  },
-  {
-    "region": "BBC Mundo",
-    "texto": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India"
   }
 ]
